@@ -1,0 +1,40 @@
+
+SOPMD ANALYSIS RESULTS
+================================================================================
+File: 100_diff.csv
+Processed: 2026-03-27 14:41:06
+
+BAND INFORMATION:
+  Detected band: Band (1550-1725 nm)
+  Wavelength range: 1550.00 - 1725.00 nm
+  Spectrum range: -46.3200 - -0.5300 dB
+
+EXTREMA COUNTING (DGD EXTRACTION):
+  Window size: 20 nm
+  Step size: 5 nm
+  Prominence threshold: 0.05 dB
+  Number of windows: 32
+  DGD range: 0.033720 - 2.079195 ps
+  Mean DGD: 0.239050 ps
+  PMD cycles: 0.5 - 26.5
+
+POLYNOMIAL FITTING RESULTS (QUADRATIC):
+  Polynomial degree: 2
+  R² = 0.668482
+  Mean SOPMD = 9.990681e-03 ps/nm
+  SOPMD range: 6.843059e-04 - 2.847074e-02 ps/nm
+  Coefficients: [ 1.53447605e-04 -4.97839201e-01  4.03668574e+02]
+
+FINAL RESULT:
+  Polynomial degree: 2 (Quadratic)
+  Mean SOPMD: 9.990681e-03 ps/nm
+  R² (goodness of fit): 0.668482
+  Quality: ACCEPTABLE
+
+FOR YOUR PAPER:
+"Second-order PMD (SOPMD) was determined via polynomial fitting of wavelength-dependent 
+DGD measurements. The spectrum spanning 1550–1725 nm was analyzed 
+using 20 nm sliding windows (step 5 nm) to extract DGD values via extrema counting. 
+A quadratic polynomial was fitted to the 32 extracted DGD points, and SOPMD was 
+calculated as the analytical derivative: d(DGD)/dλ. The resulting mean SOPMD value was 
+9.991e-03 ps/nm (R² = 0.6685)."

@@ -1,0 +1,6 @@
+measurement;maxima;minima;dgd_extrema_mean_ps;dgd_extrema_median_ps;dgd_extrema_std_ps;dgd_fourier_ps;fourier_resolution_ps;dgd_sinefit_ps;dgd_sinefit_err_ps;sinefit_r2;fringe_depth_db;note
+Sagnac_30m_18_11_2026/1.csv;6;7;1.0874;1.0849;0.0260;1.0859;0.1207;1.0883;0.0015;0.7498;5.1093;reference interpolated (different wavelength grid)
+Sagnac_30m_18_11_2026/2.csv;6;7;1.0886;1.0849;0.0254;1.0859;0.1207;1.0880;0.0015;0.7504;5.1047;reference interpolated (different wavelength grid)
+Sagnac_30m_18_11_2026/3.csv;6;7;1.0887;1.0868;0.0259;1.0859;0.1207;1.0882;0.0015;0.7498;5.1049;reference interpolated (different wavelength grid)
+Sagnac_30m_18_11_2026/4.csv;6;7;1.0899;1.0848;0.0229;1.0859;0.1207;1.0879;0.0015;0.7503;5.1099;reference interpolated (different wavelength grid)
+Sagnac_30m_18_11_2026/5.csv;6;7;1.0900;1.0848;0.0257;1.0859;0.1207;1.0883;0.0015;0.7497;5.1111;reference interpolated (different wavelength grid)

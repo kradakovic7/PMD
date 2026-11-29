@@ -1,0 +1,3 @@
+Band,DGD_ps,PMD_Coeff_ps_sqrt_km,SOPMD_ps_per_nm,N_Extrema,Wavelength_Range
+O-Band (1200 nm),0.145514,1.455140,0.00993592,14,1200.0-1425.0
+L-Band (1550 nm),0.229847,2.298469,0.02426419,11,1550.0-1725.0

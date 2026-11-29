@@ -1,0 +1,3 @@
+measurement;maxima;minima;dgd_extrema_mean_ps;dgd_extrema_median_ps;dgd_extrema_std_ps;dgd_fourier_ps;fourier_resolution_ps;fringe_depth_db;note
+test_sweep_3/1.csv;10;10;1.0437;1.0735;0.1489;1.0941;0.0796;6.3448;
+test_sweep_4/1.csv;10;10;1.0857;1.0824;0.0652;1.0941;0.0796;5.5238;

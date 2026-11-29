@@ -1,0 +1,6 @@
+measurement;maxima;minima;dgd_extrema_mean_ps;dgd_extrema_median_ps;dgd_extrema_std_ps;dgd_fourier_ps;fourier_resolution_ps;dgd_sinefit_ps;dgd_sinefit_err_ps;sinefit_r2;fringe_depth_db;note
+Sagnac_30m_18_11_2026/1.csv;7;8;1.0574;1.0895;0.1303;1.0823;0.1103;1.0915;0.0017;0.6470;5.7502;
+Sagnac_30m_18_11_2026/2.csv;7;8;1.0555;1.0849;0.1286;1.0823;0.1103;1.0916;0.0017;0.6457;5.7422;
+Sagnac_30m_18_11_2026/3.csv;7;8;1.0562;1.0868;0.1232;1.0823;0.1103;1.0916;0.0017;0.6495;5.7302;
+Sagnac_30m_18_11_2026/4.csv;7;8;1.0567;1.0995;0.1295;1.0823;0.1103;1.0905;0.0017;0.6502;5.7530;
+Sagnac_30m_18_11_2026/5.csv;7;8;1.0549;1.0774;0.1279;1.0823;0.1103;1.0914;0.0017;0.6475;5.7101;

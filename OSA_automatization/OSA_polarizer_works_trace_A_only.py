@@ -11,7 +11,7 @@ import sys
 ARDUINO_PORT = '/dev/ttyACM0'  
 ARDUINO_BAUD = 9600
 N_MEASUREMENTS = 100
-OUTPUT_DIR = 'PMD_Spectra'
+OUTPUT_DIR = 'PMD_entire_spectrum'
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
@@ -43,7 +43,7 @@ try:
     osa = rm.open_resource('ASRL/dev/ttyUSB0::INSTR')
     
     # [FIX 1] Increased timeout to 60s to cover long data transfers
-    osa.timeout = 30000 
+    osa.timeout = 90000 
     
     # [FIX 2] Disable termination character check to prevent timeouts on missing \n
     osa.read_termination = None
@@ -67,8 +67,8 @@ try:
 
     # MEASUREMENT SETUP
     osa.write("ACTV A") 
-    wstart = 1550
-    wstop = 1725
+    wstart = 1230
+    wstop = 1730
     osa.write(f"STAWL {wstart}")
     osa.write(f"STPWL {wstop}")
     
@@ -157,7 +157,7 @@ for i in range(1, N_MEASUREMENTS + 1):
     
     # OPTION: Wait for sweep status (More robust than sleep)
     osa.write("SGL")
-    sleep(40) # Keeping your sleep based on request, but ensure Sensitivity isn't HIGH
+    sleep(60) # Keeping your sleep based on request, but ensure Sensitivity isn't HIGH
     
     # D. Read & Save
     try:

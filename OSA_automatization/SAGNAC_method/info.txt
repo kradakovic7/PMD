@@ -1,0 +1,11 @@
+############## NOTES ##############
+
+usbipd list                    # find the Prologix
+usbipd bind --busid 2-9        # one time only (use your busid)
+usbipd attach --wsl --busid 2-9   # again after every replug or reboot
+
+
+
+
+1. sprememba kota polarizacije ne spremeni nič na izhodnem spektru; vsi ekstremi so na istih pozicijah
+
